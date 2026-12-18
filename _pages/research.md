@@ -17,7 +17,7 @@ Darrell Duffie*, <b>Thanawat Sornwanee</b>*, Francesco Spizzuoco*.<br />
 
 <details>
   <summary>
-    <a href="https://openreview.net/forum?id=NxjdneGUZ8" style="text-decoration: none;">Very Credible Auction</a>, ICLR AIMS Workshop 2026.<br />
+    <a href="https://openreview.net/forum?id=NxjdneGUZ8" style="text-decoration: none;">Very Credible Auction</a>, ICLR AIMS 2026.<br />
 <b>Thanawat Sornwanee</b>.<br />
   </summary>
   <img width="274" alt="Ox" src="https://tsornwanee.github.io/images/Ox.png" />
@@ -49,7 +49,7 @@ Estimation, Prediction, Inference & Testing
 ======
 <details>
   <summary>
-    <a href="https://arxiv.org/abs/2606.28730" style="text-decoration: none;">Full Conformal Prediction under Stochastic Non-Conformity Measure</a>, AISTATS Calibration for Modern AI Workshop 2026.<br />
+    <a href="https://arxiv.org/abs/2606.28730" style="text-decoration: none;">Full Conformal Prediction under Stochastic Non-Conformity Measure</a>, AISTATS Calibration for Modern AI 2026.<br />
 <b>Thanawat Sornwanee</b>.<br />
   </summary>
   <img width="274" alt="CID" src="https://tsornwanee.github.io/images/CID.png" />
@@ -89,7 +89,7 @@ LLM & AI Alignment
 ======
 <details>
   <summary>
-    <a href="https://arxiv.org/abs/2602.06078" style="text-decoration: none;">Allocate Marginal Reviews to Borderline Papers Using LLM Comparative Ranking</a>, NeurIPS Position 2026.<br />
+    <a href="https://arxiv.org/abs/2602.06078" style="text-decoration: none;">Allocate Marginal Reviews to Borderline Papers Using LLM Comparative Ranking</a>, NeurIPS 2026.<br />
     Elliot Epstein, John Winnicki, <b>Thanawat Sornwanee</b>, Rajat Dwaraknath.<br />
   </summary>
   <img width="274" alt="Allocate Marginal Reviews to Borderline Papers Using LLM Comparative Ranking" src="https://tsornwanee.github.io/images/fig_full_vs_abstract_rho_100.png" />
@@ -97,7 +97,7 @@ LLM & AI Alignment
 
 <details>
   <summary>
-    <a href="https://arxiv.org/abs/2510.26995" style="text-decoration: none;">LLMs are Overconfident: Evaluating Confidence Interval Calibration with FermiEval</a>, best paper award at AAAI AIR-FM Workshop 2026.<br />
+    <a href="https://arxiv.org/abs/2510.26995" style="text-decoration: none;">LLMs are Overconfident: Evaluating Confidence Interval Calibration with FermiEval</a>, best Paper at AAAI AIR-FM 2026.<br />
     Elliot Epstein, Rajat Dwaraknath, John Winnicki, <b>Thanawat Sornwanee</b>.<br />
   </summary>
   <img width="274" alt="FermiEval" src="https://tsornwanee.github.io/images/LUdistribution.png" />
