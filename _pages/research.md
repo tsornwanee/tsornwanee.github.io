@@ -27,13 +27,6 @@ Darrell Duffie*, <b>Thanawat Sornwanee</b>*, Francesco Spizzuoco*.<br />
 
 Diffusion
 ======
-<details>
-  <summary>
-    <a href="https://arxiv.org/abs/2604.27443" style="text-decoration: none;">ABC: Any-Subset Autoregression via Non-Markov Diffusion Bridges in Continuous Space and Time</a>, NeurIPS 2026.<br />
-Gabe Guo, <b>Thanawat Sornwanee</b>, Lutong Hao, Elon Litman, Stefano Ermon, Jose Blanchet.<br />
-  </summary>
-  <img width="274" alt="ABC" src="https://tsornwanee.github.io/images/ABC.gif" />
-</details>
 
 <details>
   <summary>
@@ -42,6 +35,16 @@ Gabe Guo, Elon Litman, <b>Thanawat Sornwanee</b>, Jose Blanchet, Stefano Ermon.<
   </summary>
   <img width="274" alt="Ox" src="https://tsornwanee.github.io/images/Ox.png" />
 </details>
+
+<details>
+  <summary>
+    <a href="https://arxiv.org/abs/2604.27443" style="text-decoration: none;">ABC: Any-Subset Autoregression via Non-Markov Diffusion Bridges in Continuous Space and Time</a>, NeurIPS 2026.<br />
+Gabe Guo, <b>Thanawat Sornwanee</b>, Lutong Hao, Elon Litman, Stefano Ermon, Jose Blanchet.<br />
+  </summary>
+  <img width="274" alt="ABC" src="https://tsornwanee.github.io/images/ABC.gif" />
+</details>
+
+
 
 <br />
 
@@ -62,6 +65,16 @@ Elliot Epstein*, Rajat Dwaraknath*, <b>Thanawat Sornwanee</b>*, John Winnicki*, 
   </summary>
   <img width="274" alt="SDKDE" src="https://github.com/user-attachments/assets/a02717a9-5d88-4a20-970b-6a109891f0ed" />
 </details>
+
+<details>
+  <summary>
+    <a href="https://openreview.net/forum?id=Y54nLII2tt" style="text-decoration: none;">Bootstrap-Zoom: Inference after Checkpoint Selection</a>, NeurIPS 2025.<br />
+Angikar Ghosal, Jaewook Lee, <b>Thanawat Sornwanee</b>*.<br />
+  </summary>
+  <img width="274" alt="SDKDE" src="https://tsornwanee.github.io/images/Ox.png" />
+</details>
+
+
 
 <br />
 
