@@ -68,7 +68,7 @@ Elliot Epstein*, Rajat Dwaraknath*, <b>Thanawat Sornwanee</b>*, John Winnicki*, 
 
 <details>
   <summary>
-    <a href="https://openreview.net/forum?id=Y54nLII2tt" style="text-decoration: none;">Bootstrap-Zoom: Inference after Checkpoint Selection</a>, NeurIPS 2025.<br />
+    <a href="https://openreview.net/forum?id=Y54nLII2tt" style="text-decoration: none;">Bootstrap-Zoom: Inference after Checkpoint Selection</a>.<br />
 Angikar Ghosal, Jaewook Lee, <b>Thanawat Sornwanee</b>*.<br />
   </summary>
   <img width="274" alt="SDKDE" src="https://tsornwanee.github.io/images/Ox.png" />
